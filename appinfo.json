@@ -1,0 +1,31 @@
+{
+  "uuid": "a1b2c3d4-e5f6-4a5b-9c8d-7e6f5a4b3c2d",
+  "shortName": "PackTrack",
+  "longName": "PackTrack",
+  "companyName": "TJDACWW",
+  "versionLabel": "1.0",
+  "sdkVersion": "3",
+  "targetPlatforms": [
+    "aplite",
+    "basalt",
+    "chalk",
+    "diorite",
+    "emery"
+  ],
+  "watchapp": {
+    "watchface": false
+  },
+  "appKeys": {
+    "KEY_SHIPMENT_NAME": 0,
+    "KEY_TRACKING_CODE": 1,
+    "KEY_STATUS": 2,
+    "KEY_INDEX": 3,
+    "KEY_CLEAR_ALL": 4
+  },
+  "capabilities": [
+    "configurable"
+  ],
+  "resources": {
+    "media": []
+  }
+}
