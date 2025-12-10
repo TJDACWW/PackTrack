@@ -1,7 +1,7 @@
 // PackTrack - PebbleKit JS
 // This file handles communication between phone and watch
 
-var configUrl = 'https://yourdomain.com/packtrack-config.html';
+var configUrl = 'https://tjdacww.github.io/PackTrack/packtrack-config.html';
 
 // Listen for when the watchface is opened
 Pebble.addEventListener('ready', function(e) {
